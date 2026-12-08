@@ -10,7 +10,8 @@
   <div class="auth-wrapper">
     <div class="auth-card">
       <h1 class="brand-title">GameVault</h1>
-      <form action="login.html" method="GET">
+      <p id="reg-msg" style="display:none; padding:10px; border-radius:6px; margin-bottom:14px; font-size:0.9rem;"></p>
+      <form id="register-form">
         <div class="form-group">
           <label for="email">Email Address</label>
           <input type="email" id="email" class="form-control" placeholder="gamer@example.com" required>
@@ -18,17 +19,24 @@
         <div class="form-group">
           <label for="reg-username">Username</label>
           <input type="text" id="reg-username" class="form-control" placeholder="Choose a username" required>
+          <small style="color:var(--text-muted); display:block; margin-top:4px; font-size:0.8rem;">
+            3–20 characters: letters, numbers, and underscores (_) only.
+          </small>
         </div>
         <div class="form-group">
           <label for="reg-password">Password</label>
           <input type="password" id="reg-password" class="form-control" placeholder="Create a password" required>
+          <small style="color:var(--text-muted); display:block; margin-top:4px; font-size:0.8rem;">
+            8–64 chars with uppercase, lowercase, number, and symbol (@$!%*?&amp;.#_-).
+          </small>
         </div>
-        <button type="submit" class="btn-primary">Create Account</button>
+        <button type="submit" id="reg-btn" class="btn-primary">Create Account</button>
       </form>
       <div class="auth-switch">
         Already have an account? <a href="login.html">Log In</a>
       </div>
     </div>
   </div>
+  <script src="register.js"></script>
 </body>
 </html>
